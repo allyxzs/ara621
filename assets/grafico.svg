@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e9d2"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#4a3421">ARA 621 · RPA Pessoal — o robô, passo a passo</text>
+<text x="40" y="74" font-family="monospace" font-size="13" fill="#7a5c3e">simulação local · 8 passos · 3.90s estimados · economia ~60.1s vs. manual</text>
+<text x="40" y="120" font-family="monospace" font-size="13" fill="#4a3421">1. visitar</text>
+<rect x="190" y="108" width="330.0" height="13" rx="6" fill="#8a5a33"/>
+<text x="530.0" y="120" font-family="monospace" font-size="13" fill="#4a3421">1200 ms — visitar https://exemplo.local/relatorio</text>
+<text x="40" y="158" font-family="monospace" font-size="13" fill="#4a3421">2. extrair</text>
+<rect x="190" y="146" width="55.0" height="13" rx="6" fill="#8a5a33"/>
+<text x="255.0" y="158" font-family="monospace" font-size="13" fill="#4a3421">200 ms — extrair #total-vendas → {{total}}</text>
+<text x="40" y="196" font-family="monospace" font-size="13" fill="#4a3421">3. preencher</text>
+<rect x="190" y="184" width="137.5" height="13" rx="6" fill="#8a5a33"/>
+<text x="337.5" y="196" font-family="monospace" font-size="13" fill="#4a3421">500 ms — preencher #campo-resumo</text>
+<text x="40" y="234" font-family="monospace" font-size="13" fill="#4a3421">4. preencher</text>
+<rect x="190" y="222" width="137.5" height="13" rx="6" fill="#8a5a33"/>
+<text x="337.5" y="234" font-family="monospace" font-size="13" fill="#4a3421">500 ms — preencher #campo-senha</text>
+<text x="40" y="272" font-family="monospace" font-size="13" fill="#4a3421">5. clicar</text>
+<rect x="190" y="260" width="96.3" height="13" rx="6" fill="#8a5a33"/>
+<text x="296.3" y="272" font-family="monospace" font-size="13" fill="#4a3421">350 ms — clicar em #botao-enviar</text>
+<text x="40" y="310" font-family="monospace" font-size="13" fill="#4a3421">6. esperar</text>
+<rect x="190" y="298" width="220.0" height="13" rx="6" fill="#8a5a33"/>
+<text x="420.0" y="310" font-family="monospace" font-size="13" fill="#4a3421">800 ms — esperar 800 ms</text>
+<text x="40" y="348" font-family="monospace" font-size="13" fill="#4a3421">7. verificar</text>
+<rect x="190" y="336" width="41.3" height="13" rx="6" fill="#8a5a33"/>
+<text x="241.3" y="348" font-family="monospace" font-size="13" fill="#4a3421">150 ms — verificar texto "{{total}}"</text>
+<text x="40" y="386" font-family="monospace" font-size="13" fill="#4a3421">8. extrair</text>
+<rect x="190" y="374" width="55.0" height="13" rx="6" fill="#8a5a33"/>
+<text x="255.0" y="386" font-family="monospace" font-size="13" fill="#4a3421">200 ms — extrair .status → {{status}}</text>
+<text x="40" y="438" font-family="monospace" font-size="12" fill="#7a5c3e">gerado pelo próprio ARA 621 · comando grafico · sem rede</text>
+</svg>
