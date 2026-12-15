@@ -1,0 +1,14 @@
+{
+  "nome": "Relatório semanal de vendas",
+  "descricao": "Lê o total da semana, preenche o resumo e envia — a tarefa chata de toda segunda.",
+  "passos": [
+    {"tipo": "visitar", "url": "https://exemplo.local/relatorio"},
+    {"tipo": "extrair", "seletor": "#total-vendas", "variavel": "total"},
+    {"tipo": "preencher", "seletor": "#campo-resumo", "valor": "Total da semana: {{total}}"},
+    {"tipo": "preencher", "seletor": "#campo-senha", "valor": "cole-sua-senha-aqui", "segredo": true},
+    {"tipo": "clicar", "seletor": "#botao-enviar"},
+    {"tipo": "esperar", "ms": 800},
+    {"tipo": "verificar", "texto": "{{total}}"},
+    {"tipo": "extrair", "seletor": ".status", "variavel": "status"}
+  ]
+}
